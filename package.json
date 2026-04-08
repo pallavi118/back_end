@@ -1,0 +1,22 @@
+{
+  "name": "back_end",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "types": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pallavi118/back_end.git"
+  },
+  "keywords": [],
+  "author": "pallavi",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/pallavi118/back_end/issues"
+  },
+  "homepage": "https://github.com/pallavi118/back_end#readme"
+}
